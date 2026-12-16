@@ -12,8 +12,10 @@ syn sync fromstart
 syn cluster razorTop contains=TOP
 
 " HTML
-syn include @razorhtmlCss syntax/css.vim | unlet! b:current_syntax
-syn include @razorhtmlJavaScript syntax/javascript.vim | unlet! b:current_syntax
+syn include @razorhtmlCss syntax/css.vim
+unlet! b:current_syntax
+syn include @razorhtmlJavaScript syntax/javascript.vim
+unlet! b:current_syntax
 
 syn case ignore
 
